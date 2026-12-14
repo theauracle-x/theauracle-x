@@ -1,4 +1,4 @@
-# **Hey there!👋 I'm Seraphim.**
+# **Hey there!👋 I'm Dominion.**
 
 ## **About me**
 
